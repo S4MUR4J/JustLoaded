@@ -1,6 +1,6 @@
 # JustLoaded
 
-[![Tests](https://github.com/S4MUR4J/JustLoaded/actions/workflows/dotnet-test.yaml/badge.svg)](https://github.com/S4MUR4J/JustLoaded/actions/workflows/dotnet-test.yaml)
+[![Tests](https://github.com/LubieKakao1212/JustLoaded/actions/workflows/dotnet-test.yaml/badge.svg)](https://github.com/LubieKakao1212/JustLoaded/actions/workflows/dotnet-test.yaml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![.NET](https://img.shields.io/badge/.NET-netstandard2.1%20%7C%20net10.0-512BD4)
 
@@ -104,7 +104,7 @@ The [`Examples`](Examples) directory has runnable projects:
 You need the [.NET 10 SDK](https://dotnet.microsoft.com/download).
 
 ```sh
-git clone https://github.com/S4MUR4J/JustLoaded.git
+git clone https://github.com/LubieKakao1212/JustLoaded.git
 cd JustLoaded
 dotnet build
 dotnet test

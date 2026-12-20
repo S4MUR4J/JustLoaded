@@ -31,7 +31,7 @@ Contributions go through forks:
    ```sh
    git clone https://github.com/<your-username>/JustLoaded.git
    cd JustLoaded
-   git remote add upstream https://github.com/S4MUR4J/JustLoaded.git
+   git remote add upstream https://github.com/LubieKakao1212/JustLoaded.git
    ```
 
 3. Create a branch for your change from an up-to-date `master`:
